@@ -1,0 +1,38 @@
+# Security Audit: Browser Extensions
+
+**Date:** 2025-10-30
+
+## Steps Taken 
+
+1. Opened the Extensions manager (Microsoft Edge).
+2. Reviewed all installed extensions.
+
+## Extensions Reviewed
+
+- **McAfee® WebAdvisor**  
+  *Status: Kept*  
+  *Reason: Security tool from a known provider.*
+
+- **Google Docs Offline**  
+  *Status: Kept*  
+  *Reason: Official Google extension for offline docs.*
+
+## Extensions Removed
+*None – all current extensions are from reputable vendors and serve useful purposes.*
+
+## Browser Performance After Audit
+- Extensions page loads quickly.
+- No abnormal browser behavior.
+
+## Research Findings: Risks of Malicious Extensions
+
+- Can track and steal browsing data or login credentials.
+- May inject ads, change search engine settings, or slow browser performance.
+- Risk of downloading malware that compromises device security.
+
+## Recommendations
+
+- **Install extensions only from trusted sources (Chrome Web Store, Microsoft Store).**
+- **Regularly review installed extensions for unusual names or permissions.**
+- **Remove unused or suspicious extensions immediately.**
+- **Keep software and extensions updated to patch vulnerabilities.**
